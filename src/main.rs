@@ -6,11 +6,7 @@ use ruquotes::{base_url, quote_from, API_URL_ENV};
 use std::process::exit;
 
 #[derive(Parser)]
-#[clap(
-    author = "Eliaz Bobadilla",
-    version = "0.2.0",
-    about = "Print random quotes."
-)]
+#[clap(author = "Eliaz Bobadilla", version, about = "Print random quotes.")]
 struct Args {
     #[clap(short, long, default_value_t = 1)]
     times: usize,
